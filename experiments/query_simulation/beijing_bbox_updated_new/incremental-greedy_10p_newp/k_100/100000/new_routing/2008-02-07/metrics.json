@@ -1,0 +1,19 @@
+{
+    "date": "2008-02-07",
+    "num_hubs": 100,
+    "num_total_pkgs": 87326,
+    "delivered": 54578,
+    "avg_pkg_per_trip": 7.00889739835567,
+    "standard_deviation_pkg_per_trip": 3.6928213480278553,
+    "max_packages_in_one_trip": 10,
+    "trips_with_packages": 8879,
+    "success_rate_24h": 0.6242699768682867,
+    "success_rate_eod": 0.6085129285665208,
+    "success_num_24": 54515,
+    "success_num_eod": 53139,
+    "success_num_nodeadline": 54578,
+    "total_success_rate": 0.6249914114925681,
+    "avg_delivery_time_hours": 7.283225937582807,
+    "avg_delivery_time_hours_24h": 7.262877421019383,
+    "avg_delivery_time_hours_EOD": 6.996803802565437
+}
