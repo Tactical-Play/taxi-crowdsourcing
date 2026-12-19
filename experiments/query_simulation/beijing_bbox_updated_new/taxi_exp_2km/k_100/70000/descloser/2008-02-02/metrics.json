@@ -1,0 +1,15 @@
+{
+    "date": "2008-02-02",
+    "num_hubs": 100,
+    "num_total_pkgs": 56157,
+    "delivered": 1458,
+    "success_rate_24h": 0.02589169649375857,
+    "success_rate_eod": 0.023558950798653774,
+    "success_num_24": 1454,
+    "success_num_eod": 1323,
+    "success_num_nodeadline": 1458,
+    "total_success_rate": 0.025962925369944975,
+    "avg_delivery_time_hours": 15.198666129554946,
+    "avg_delivery_time_hours_24h": 15.167611474298297,
+    "avg_delivery_time_hours_EOD": 14.534597684104938
+}
