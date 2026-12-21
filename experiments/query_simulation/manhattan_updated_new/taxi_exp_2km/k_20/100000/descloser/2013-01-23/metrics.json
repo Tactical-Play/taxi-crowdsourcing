@@ -1,0 +1,15 @@
+{
+    "date": "2013-01-23",
+    "num_hubs": 20,
+    "num_total_pkgs": 53777,
+    "delivered": 53777,
+    "success_rate_24h": 1.0,
+    "success_rate_eod": 1.0,
+    "success_num_24": 53777,
+    "success_num_eod": 53777,
+    "success_num_nodeadline": 53777,
+    "total_success_rate": 1.0,
+    "avg_delivery_time_hours": 3.671125531918984,
+    "avg_delivery_time_hours_24h": 3.671125531918984,
+    "avg_delivery_time_hours_EOD": 3.671125531918984
+}
